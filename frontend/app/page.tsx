@@ -19,7 +19,7 @@ export default function Home() {
   const [format,setFormat] = useState("png")
   
 
-  const API = "http://127.0.0.1:8000"
+  const API = "https://rockview-api.onrender.com"
 
 
   // Upload Image
