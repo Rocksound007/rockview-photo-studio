@@ -3,8 +3,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import StreamingResponse, Response
 from rembg import remove
 from PIL import Image
-from ai_tools.retouch import skin_smooth, brightness, contrast, saturation, sharpen
-from ai_tools.filters import vintage, cool
+from backend.ai_tools.retouch import skin_smooth, brightness, contrast, saturation, sharpen
+from backend.ai_tools.filters import vintage, cool
 from ai_tools.enhance import face_enhance
 from fastapi import Form
 import io
